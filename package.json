@@ -102,7 +102,7 @@
     "@fortawesome/react-fontawesome": "3.5.0",
     "@hookform/resolvers": "5.9.1",
     "@huggingface/inference": "^4.13.28",
-    "@huggingface/transformers": "^3.8.1",
+    "@huggingface/transformers": "^4.3.2",
     "@lemonsqueezy/lemonsqueezy.js": "^4.0.0",
     "@mantine/hooks": "^8.3.18",
     "@mdx-js/loader": "3.1.1",
